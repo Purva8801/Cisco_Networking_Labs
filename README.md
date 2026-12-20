@@ -2,13 +2,11 @@
 
 ### Hands-On Networking Projects | Cisco Packet Tracer
 
-A hands-on networking portfolio showcasing practical implementations of routing, NAT, ACLs, VLANs, and DHCP using Cisco Packet Tracer.
-
 Welcome to my Cisco Networking Labs repository!
 
-This repository showcases my practical learning and hands-on experience in computer networking using **Cisco Packet Tracer**. It contains 16 networking projects covering network configuration, routing, network segmentation, and IP address management.
+This repository showcases my practical learning and hands-on experience in computer networking using **Cisco Packet Tracer**. It contains different networking projects covering routing, network interconnection, NAT, PAT, ACL, VLAN configuration, and DHCP.
 
-The goal of this repository is to document practical implementations of networking concepts through simulated network topologies, configurations, and connectivity testing.
+Each project demonstrates practical implementation of networking concepts through network topologies and device configurations.
 
 ---
 
@@ -23,62 +21,66 @@ The goal of this repository is to document practical implementations of networki
 
 ---
 
-## 🔹 1. Networking Projects
+## 🚀 Projects
 
-Explore network topologies involving multiple routers, interconnected networks, static and default routing, Network Address Translation (NAT), Port Address Translation (PAT), and Access Control Lists (ACL).
+### 1. Networking Projects
 
-**Topics covered:**
+This section contains practical networking implementations involving multiple routers, network interconnections, routing configurations, ISP connectivity, NAT, PAT, and Access Control Lists.
+
+**Key Concepts:**
 - Static Routing
 - Default Routing
 - Network Address Translation (NAT)
 - Port Address Translation (PAT)
 - Access Control Lists (ACL)
-- ISP Connectivity and Network Interconnection
+- ISP Connectivity
+- Dual ISP Failover
+- Network Interconnection
 
-📁 **Folder:** `Networking-Projects/`
+📁 Folder: `Networking-Projects`
 
 ---
 
-## 🔹 2. VLAN Projects
+### 2. VLAN Projects
 
-Explore network segmentation through Virtual LANs and practical switching configurations.
+This section focuses on Virtual LAN configuration and network segmentation using Cisco switches and routers.
 
-**Topics covered:**
+**Key Concepts:**
 - VLAN Creation and Configuration
 - Access Port Configuration
-- Trunk Configuration
-- Inter-VLAN Routing Concepts
+- Trunk Port Configuration
+- Inter-VLAN Routing
+- Router-on-a-Stick
 - Layer 2 and Layer 3 Switching
+- Static and Default Routing with VLANs
 
-📁 **Folder:** `VLAN-Projects/`
+📁 Folder: `VLAN-Projects`
 
 ---
 
-## 🔹 3. DHCP Projects
+### 3. DHCP Projects
 
-Explore Dynamic Host Configuration Protocol implementations for automatic IP address allocation and network configuration.
+This section demonstrates Dynamic Host Configuration Protocol (DHCP) implementation for automatic IP address allocation in networks.
 
-**Topics covered:**
-- DHCP Server Configuration
-- DHCP Pools
+**Key Concepts:**
+- DHCP Configuration
+- DHCP Address Pools
 - Automatic IP Address Allocation
-- Default Gateway Assignment
-- DHCP in VLAN-Based Networks
+- Default Gateway Configuration
+- DHCP in Multi-Device Networks
 
-📁 **Folder:** `DHCP-Projects/`
+📁 Folder: `DHCP-Projects`
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-- **Cisco Packet Tracer** – Network simulation and configuration
-- **Cisco Routers and Switches** – Network infrastructure
-- **IPv4 Addressing and Subnetting** – IP configuration and network planning
-- **Static and Default Routing** – Network connectivity
-- **NAT and PAT** – Address translation
-- **ACL** – Traffic filtering and access control
-- **VLAN** – Network segmentation
-- **DHCP** – Dynamic IP address allocation
+- Cisco Packet Tracer
+- Cisco Routers
+- Cisco Switches
+- Networking Protocols
+- CLI (Command Line Interface)
+- IPv4 Addressing and Subnetting
 
 ---
 
@@ -86,47 +88,50 @@ Explore Dynamic Host Configuration Protocol implementations for automatic IP add
 
 Through these projects, I aim to:
 
-- Understand practical network design and implementation.
-- Configure routers and switches.
-- Establish communication between different networks.
-- Implement routing and network security concepts.
-- Configure VLANs and DHCP services.
-- Understand network segmentation and IP address management.
-- Test connectivity and troubleshoot network issues.
+- Understand practical networking concepts.
+- Configure routers and switches using Cisco CLI.
+- Implement routing between multiple networks.
+- Configure VLANs and network segmentation.
+- Understand NAT, PAT, and ACL implementation.
+- Configure DHCP for automatic IP allocation.
+- Develop practical troubleshooting skills.
 
 ---
 
-## 📌 Repository Structure
+## 📁 Repository Structure
 
 ```text
 Cisco-Networking-Labs/
 │
 ├── Networking-Projects/
-│   └── Packet Tracer files (.pkt)
+│   ├── README.md
+│   └── Packet Tracer Projects (.pkt)
 │
 ├── VLAN-Projects/
-│   └── Packet Tracer files (.pkt)
+│   ├── README.md
+│   └── Packet Tracer Projects (.pkt)
 │
 ├── DHCP-Projects/
-│   └── Packet Tracer files (.pkt)
+│   ├── README.md
+│   └── Packet Tracer Projects (.pkt)
 │
 └── README.md
 ```
 
 ---
 
-## 🚀 About This Portfolio
+## 💡 About This Portfolio
 
-These projects represent my hands-on practice and continuous learning in computer networking.
+This repository represents my hands-on practice and continuous learning in computer networking.
 
-Each project focuses on implementing networking concepts, configuring network devices, and understanding how different components communicate within a network.
+The projects are created using Cisco Packet Tracer to gain practical experience in network design, configuration, implementation, and troubleshooting.
 
-This repository will continue to grow as I explore more networking technologies and practical configurations.
+The Packet Tracer files (`.pkt`) can be downloaded and opened using Cisco Packet Tracer to explore the network topologies and configurations.
 
 ---
 
-### ⭐ Thank You for Visiting!
+## 🙌 Thank You!
 
-Feel free to explore the projects and their configurations.
+Thank you for visiting my Cisco Networking Labs repository!
 
-**Happy Networking!** 🌐
+I'm continuously learning and improving my networking skills through practical implementations and hands-on projects.
