@@ -16,10 +16,10 @@ The goal of this repository is to document practical implementations of networki
 
 | Category | Projects | Topics Covered |
 |---|---:|---|
-| Networking Projects | 9 | Static Routing, Default Routing, NAT, PAT, ACL |
+| Networking Projects | 10 | Static Routing, Default Routing, NAT, PAT, ACL |
 | VLAN Projects | 5 | VLAN Configuration, Access Ports, Trunking, Inter-VLAN Concepts |
 | DHCP Projects | 2 | DHCP Configuration, Automatic IP Address Allocation |
-| **Total** | **16** | |
+| **Total** | **17** | |
 
 ---
 
